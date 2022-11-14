@@ -1,5 +1,5 @@
-- Converter(CSV to SQL) 활용하여 소스 데이터 변환
-- Converter 출처: https://www.convertcsv.com/csv-to-sql.htm
+- 웹 기반 소스 데이터 변환 서비스 활용(CSV to SQL)
+- 데이터 변환 서비스 출처: https://www.convertcsv.com/csv-to-sql.htm
 
 ```sql
 # DDL
