@@ -2,6 +2,7 @@
 - Converter 출처: https://www.convertcsv.com/csv-to-sql.htm
 
 ```sql
+# DDL
 CREATE TABLE item(
    상품번호 INTEGER  NOT NULL PRIMARY KEY AUTO_INCREMENT,
   상품명  VARCHAR(64) NOT NULL,
@@ -9,6 +10,7 @@ CREATE TABLE item(
   재고수량 INTEGER  NOT NULL
 );
 
+# DML
 INSERT INTO item(상품번호,상품명,판매가격,재고수량) VALUES (768848,'[STANLEY] GO CERAMIVAC 진공 텀블러/보틀 3종',21000,45);
 INSERT INTO item(상품번호,상품명,판매가격,재고수량) VALUES (748943,'디오디너리 데일리 세트 (Daily set)',19000,89);
 INSERT INTO item(상품번호,상품명,판매가격,재고수량) VALUES (779989,'버드와이저 HOME DJing 굿즈 세트',35000,43);
